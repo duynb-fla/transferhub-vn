@@ -1,0 +1,23 @@
+[
+  {"id":"p-messi","name":"Lionel Messi","nationality":"Argentina","position":"Tiền đạo / Tiền vệ tấn công","era":"Đương đại","kind":"Cầu thủ có thật","verification":"Chưa đồng bộ nguồn dữ liệu hồ sơ, câu lạc bộ, ảnh và thống kê"},
+  {"id":"p-ronaldo","name":"Cristiano Ronaldo","nationality":"Bồ Đào Nha","position":"Tiền đạo","era":"Đương đại","kind":"Cầu thủ có thật","verification":"Chưa đồng bộ nguồn dữ liệu hồ sơ, câu lạc bộ, ảnh và thống kê"},
+  {"id":"p-mbappe","name":"Kylian Mbappé","nationality":"Pháp","position":"Tiền đạo","era":"Đương đại","kind":"Cầu thủ có thật","verification":"Chưa đồng bộ nguồn dữ liệu hồ sơ, câu lạc bộ, ảnh và thống kê"},
+  {"id":"p-haaland","name":"Erling Haaland","nationality":"Na Uy","position":"Tiền đạo","era":"Đương đại","kind":"Cầu thủ có thật","verification":"Chưa đồng bộ nguồn dữ liệu hồ sơ, câu lạc bộ, ảnh và thống kê"},
+  {"id":"p-vini","name":"Vinícius Júnior","nationality":"Brazil","position":"Tiền đạo cánh","era":"Đương đại","kind":"Cầu thủ có thật","verification":"Chưa đồng bộ nguồn dữ liệu hồ sơ, câu lạc bộ, ảnh và thống kê"},
+  {"id":"p-bellingham","name":"Jude Bellingham","nationality":"Anh","position":"Tiền vệ","era":"Đương đại","kind":"Cầu thủ có thật","verification":"Chưa đồng bộ nguồn dữ liệu hồ sơ, câu lạc bộ, ảnh và thống kê"},
+  {"id":"p-yamal","name":"Lamine Yamal","nationality":"Tây Ban Nha","position":"Tiền đạo cánh","era":"Đương đại","kind":"Cầu thủ có thật","verification":"Chưa đồng bộ nguồn dữ liệu hồ sơ, câu lạc bộ, ảnh và thống kê"},
+  {"id":"p-pedri","name":"Pedri","nationality":"Tây Ban Nha","position":"Tiền vệ","era":"Đương đại","kind":"Cầu thủ có thật","verification":"Chưa đồng bộ nguồn dữ liệu hồ sơ, câu lạc bộ, ảnh và thống kê"},
+  {"id":"p-pele","name":"Pelé","nationality":"Brazil","position":"Tiền đạo","era":"Huyền thoại","kind":"Cầu thủ có thật","verification":"Chưa nhập hồ sơ lịch sử chi tiết; cần xác minh nguồn"},
+  {"id":"p-maradona","name":"Diego Maradona","nationality":"Argentina","position":"Tiền vệ tấn công","era":"Huyền thoại","kind":"Cầu thủ có thật","verification":"Chưa nhập hồ sơ lịch sử chi tiết; cần xác minh nguồn"},
+  {"id":"p-cruyff","name":"Johan Cruyff","nationality":"Hà Lan","position":"Tiền đạo / Tiền vệ tấn công","era":"Huyền thoại","kind":"Cầu thủ có thật","verification":"Chưa nhập hồ sơ lịch sử chi tiết; cần xác minh nguồn"},
+  {"id":"p-zidane","name":"Zinedine Zidane","nationality":"Pháp","position":"Tiền vệ","era":"Huyền thoại","kind":"Cầu thủ có thật","verification":"Chưa nhập hồ sơ lịch sử chi tiết; cần xác minh nguồn"},
+  {"id":"p-ronaldinho","name":"Ronaldinho","nationality":"Brazil","position":"Tiền vệ tấn công / Tiền đạo cánh","era":"Huyền thoại","kind":"Cầu thủ có thật","verification":"Chưa nhập hồ sơ lịch sử chi tiết; cần xác minh nguồn"},
+  {"id":"p-r9","name":"Ronaldo Nazário","nationality":"Brazil","position":"Tiền đạo","era":"Huyền thoại","kind":"Cầu thủ có thật","verification":"Chưa nhập hồ sơ lịch sử chi tiết; cần xác minh nguồn"},
+  {"id":"p-maldini","name":"Paolo Maldini","nationality":"Ý","position":"Hậu vệ","era":"Huyền thoại","kind":"Cầu thủ có thật","verification":"Chưa nhập hồ sơ lịch sử chi tiết; cần xác minh nguồn"},
+  {"id":"p-beckenbauer","name":"Franz Beckenbauer","nationality":"Đức","position":"Hậu vệ / Tiền vệ phòng ngự","era":"Huyền thoại","kind":"Cầu thủ có thật","verification":"Chưa nhập hồ sơ lịch sử chi tiết; cần xác minh nguồn"},
+  {"id":"p-yashin","name":"Lev Yashin","nationality":"Liên Xô","position":"Thủ môn","era":"Huyền thoại","kind":"Cầu thủ có thật","verification":"Chưa nhập hồ sơ lịch sử chi tiết; cần xác minh nguồn"},
+  {"id":"p-henry","name":"Thierry Henry","nationality":"Pháp","position":"Tiền đạo","era":"Huyền thoại","kind":"Cầu thủ có thật","verification":"Chưa nhập hồ sơ lịch sử chi tiết; cần xác minh nguồn"},
+  {"id":"p-puskas","name":"Ferenc Puskás","nationality":"Hungary","position":"Tiền đạo","era":"Huyền thoại","kind":"Cầu thủ có thật","verification":"Chưa nhập hồ sơ lịch sử chi tiết; cần xác minh nguồn"},
+  {"id":"p-di-stefano","name":"Alfredo Di Stéfano","nationality":"Argentina / Tây Ban Nha","position":"Tiền đạo","era":"Huyền thoại","kind":"Cầu thủ có thật","verification":"Chưa nhập hồ sơ lịch sử chi tiết; cần xác minh nguồn"},
+  {"id":"p-eusebio","name":"Eusébio","nationality":"Bồ Đào Nha","position":"Tiền đạo","era":"Huyền thoại","kind":"Cầu thủ có thật","verification":"Chưa nhập hồ sơ lịch sử chi tiết; cần xác minh nguồn"}
+]

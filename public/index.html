@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c1715">
+  <meta name="description" content="TransferHub — nền tảng quản lý và mô phỏng bóng đá với giao diện hoàn toàn bằng tiếng Việt.">
+  <title>TransferHub — Quản lý bóng đá</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand-lockup">
+        <div class="brand-mark"><span></span><span></span><span></span><span></span></div>
+        <div><div class="brand-name">TransferHub</div><div class="brand-caption">TRUNG TÂM QUẢN LÝ BÓNG ĐÁ</div></div>
+      </div>
+      <div class="club-switcher">
+        <div class="club-crest">TH</div>
+        <div class="club-switch-text"><strong id="sidebar-club-name">Câu lạc bộ của bạn</strong><small>Chế độ quản lý</small></div>
+        <span class="switch-chevron">⌄</span>
+      </div>
+      <div class="nav-label">TRUNG TÂM ĐIỀU HÀNH</div>
+      <nav class="main-nav" id="main-nav" aria-label="Điều hướng chính"></nav>
+      <div class="sidebar-bottom">
+        <div class="season-mini"><div class="season-mini-icon">◷</div><div><small>MÙA GIẢI ĐANG CHƠI</small><strong id="sidebar-season">2026–2027</strong></div></div>
+        <button class="nav-link settings-link" data-route="settings"><span class="nav-icon">⚙</span><span>Cài đặt</span></button>
+        <div class="user-mini"><div class="user-avatar">QL</div><div><strong>Nhà quản lý</strong><small>Chế độ ngoại tuyến</small></div><span class="online-dot"></span></div>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="mobile-menu icon-button" id="mobile-menu" aria-label="Mở menu">☰</button>
+          <div class="breadcrumb"><span>TransferHub</span><i>/</i><strong id="breadcrumb-current">Tổng quan</strong></div>
+        </div>
+        <div class="topbar-actions">
+          <div class="season-pill"><span class="pulse-dot"></span><span id="top-season">Mùa giải 2026–2027</span></div>
+          <button class="icon-button notification-button" id="notifications-button" aria-label="Thông báo">♧<b></b></button>
+          <div class="top-user"><div class="user-avatar small">QL</div><span>Nhà quản lý</span><span class="chevron">⌄</span></div>
+        </div>
+      </header>
+
+      <section class="content-wrap">
+        <div class="page-heading">
+          <div><div class="eyebrow" id="page-eyebrow">BẢNG ĐIỀU KHIỂN</div><h1 id="page-title">Tổng quan</h1><p id="page-subtitle">Theo dõi toàn bộ hoạt động của câu lạc bộ trong một nơi.</p></div>
+          <div class="heading-actions" id="heading-actions"><button class="button button-quiet" data-action="advance-day">◷ Tiến tới ngày tiếp theo</button><button class="button button-primary" data-route="matches">Xem trận đấu <span>↗</span></button></div>
+        </div>
+        <div id="page-content" aria-live="polite"></div>
+        <footer class="app-footer"><span>TransferHub · Bản nền tảng thử nghiệm</span><span>Toàn bộ nhãn giao diện bằng tiếng Việt</span><span id="footer-provider">Nguồn dữ liệu bóng đá: chưa kết nối</span></footer>
+      </section>
+    </main>
+  </div>
+  <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="true"></div>
+  <div class="modal-backdrop" id="modal-backdrop" hidden><div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"></div></div>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
+  <script src="/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+{
+  "name": "transferhub",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Nền tảng quản lý và mô phỏng bóng đá TransferHub, giao diện tiếng Việt",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "check:vi": "node scripts/check-vietnamese.mjs",
+    "check": "npm run check:vi && npm test",
+    "test": "node scripts/smoke-test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.800.0"
+  }
+}

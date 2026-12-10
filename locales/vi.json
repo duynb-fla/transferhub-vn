@@ -1,0 +1,68 @@
+{
+  "app": {
+    "name": "TransferHub",
+    "tagline": "Trung tâm quản lý bóng đá",
+    "language": "Tiếng Việt"
+  },
+  "common": {
+    "overview": "Tổng quan",
+    "club": "Quản lý câu lạc bộ",
+    "national": "Quản lý đội tuyển quốc gia",
+    "players": "Hồ sơ cầu thủ",
+    "transfers": "Thị trường chuyển nhượng",
+    "tactics": "Đội hình & chiến thuật",
+    "matches": "Trận đấu",
+    "fixtures": "Lịch & giải đấu",
+    "career": "Chế độ sự nghiệp",
+    "academy": "Học viện bóng đá",
+    "scouting": "Tuyển trạch",
+    "stadium": "Sân vận động",
+    "finance": "Tài chính & hợp đồng",
+    "awards": "Giải thưởng",
+    "legends": "Chuyển nhượng huyền thoại",
+    "legendaryClub": "Xây dựng CLB toàn huyền thoại",
+    "settings": "Cài đặt"
+  },
+  "status": {
+    "real": "Dữ liệu thực tế",
+    "simulated": "Mô phỏng trong trò chơi",
+    "unverified": "Chưa xác minh",
+    "notConnected": "Chưa kết nối nguồn dữ liệu"
+  },
+  "terms": {
+    "transferMarket": "Thị trường chuyển nhượng",
+    "squad": "Đội hình",
+    "tactics": "Chiến thuật",
+    "formation": "Sơ đồ đội hình",
+    "playerProfile": "Hồ sơ cầu thủ",
+    "contract": "Hợp đồng",
+    "wage": "Tiền lương",
+    "transferFee": "Phí chuyển nhượng",
+    "match": "Trận đấu",
+    "fixtures": "Lịch thi đấu",
+    "standings": "Bảng xếp hạng",
+    "scouting": "Tuyển trạch",
+    "youthAcademy": "Học viện bóng đá",
+    "stadium": "Sân vận động",
+    "fitness": "Thể lực",
+    "form": "Phong độ",
+    "injury": "Chấn thương",
+    "suspension": "Treo giò",
+    "season": "Mùa giải",
+    "careerMode": "Chế độ sự nghiệp",
+    "legendaryTransfer": "Chuyển nhượng huyền thoại",
+    "legendaryClub": "Câu lạc bộ toàn huyền thoại",
+    "primeVersion": "Phiên bản đỉnh cao",
+    "goalkeeper": "Thủ môn",
+    "defender": "Hậu vệ",
+    "midfielder": "Tiền vệ",
+    "forward": "Tiền đạo"
+  },
+  "alerts": {
+    "saveLocal": "Đã lưu tiến trình trên thiết bị này.",
+    "saveServer": "Đã lưu bản sự nghiệp trên máy chủ.",
+    "saveError": "Không thể lưu bản sự nghiệp. Vui lòng thử lại.",
+    "missingData": "Chưa có dữ liệu được xác minh cho mục này.",
+    "simulationOnly": "Đây là kết quả mô phỏng trong trò chơi, không phải kết quả ngoài đời."
+  }
+}
